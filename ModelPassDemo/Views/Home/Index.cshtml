@@ -1,0 +1,40 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container">
+   <form name=" fr" action="Product/ShowData" method="post">
+      <div>
+          <label>Enter product Id</label>
+      </div>
+      <div>
+          <input type = "text" name="prodid" />
+      </div>
+        <div>
+            <label>Enter product name</label>
+        </div>
+        <div>
+            <input type="text" name="prodname" />
+        </div>
+        <div>
+            <label>Enter product Qty</label>
+        </div>
+        <div>
+            <input type="text" name="prodqty" />
+        </div>
+           <div>
+          <label>Enter product price</label>
+      </div>
+      <div>
+          <input type = "text" name="prodprice" />
+      </div>
+      <div>
+          <input type="submit"  value="Send data" />
+      </div>
+
+   
+
+
+
+    </form>
+</div>
